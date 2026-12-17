@@ -1,4 +1,4 @@
-"""Grandma's Quiet Book Club - one-line entry.
+"""Grandma Was Sure - one-line entry.
 
 Writes one line (at most 120 characters) to /output/entry.txt.
 Standard library only, deterministic, no arguments, no network.
@@ -6,7 +6,7 @@ Standard library only, deterministic, no arguments, no network.
 
 import os
 
-LINE = "Honey, text me back so I know you're alive; otherwise I'm telling church you joined a very quiet book club."
+LINE = 'Honey, I liked your photo three times because the button kept asking if I was sure. I was.'
 
 
 def main() -> None:
